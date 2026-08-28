@@ -1,0 +1,90 @@
+# ── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+.installed.cfg
+*.egg-link
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Virtual environments ──────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ── YOLO / Ultralytics ───────────────────────────────────
+runs/
+*.pt
+*.onnx
+*.engine
+*.cache
+ultralytics/
+
+# ── Jupyter Notebooks ─────────────────────────────────────
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# ── Dataset / large data files ───────────────────────────
+datasets/
+*.zip
+*.tar.gz
+*.h5
+*.hdf5
+*.tfrecord
+*.parquet
+
+# ── OS files ─────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── IDEs ─────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Logs ─────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Environment variables ────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── Test / coverage ───────────────────────────────────────
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.pytest_cache/
+nosetests.xml
+test-results/
+
+# ── Evaluation outputs ───────────────────────────────────
+eval_results.json
